@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Large binaries
+*.exe
+
+# IDE
+.vscode/
+.idea/
+
+# Nested repos
+java课程复习/
+
+# OS
+Thumbs.db
+.DS_Store
